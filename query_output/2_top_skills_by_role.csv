@@ -1,0 +1,41 @@
+role_group,skill,job_count,pct_of_jobs,rnk
+Business Analyst,sql,766,52.9,1
+Business Analyst,excel,663,45.8,2
+Business Analyst,tableau,420,29.0,3
+Business Analyst,python,383,26.4,4
+Business Analyst,power bi,326,22.5,5
+Business Analyst,r,192,13.3,6
+Business Analyst,powerpoint,182,12.6,7
+Business Analyst,azure,140,9.7,8
+Business Analyst,word,121,8.4,9
+Business Analyst,flow,112,7.7,10
+Data Analyst,sql,3852,65.6,1
+Data Analyst,python,2646,45.0,2
+Data Analyst,excel,2423,41.2,3
+Data Analyst,tableau,2013,34.3,4
+Data Analyst,power bi,1489,25.3,5
+Data Analyst,r,1183,20.1,6
+Data Analyst,azure,659,11.2,7
+Data Analyst,sas,564,9.6,8
+Data Analyst,aws,546,9.3,9
+Data Analyst,powerpoint,464,7.9,10
+Data Engineer,sql,16135,72.9,1
+Data Engineer,python,14472,65.3,2
+Data Engineer,spark,9149,41.3,3
+Data Engineer,aws,8979,40.5,4
+Data Engineer,azure,8444,38.1,5
+Data Engineer,java,5060,22.8,6
+Data Engineer,hadoop,4993,22.5,7
+Data Engineer,scala,4573,20.6,8
+Data Engineer,kafka,4516,20.4,9
+Data Engineer,databricks,4440,20.0,10
+Data Scientist,python,11024,80.3,1
+Data Scientist,sql,7672,55.9,2
+Data Scientist,r,5077,37.0,3
+Data Scientist,aws,3228,23.5,4
+Data Scientist,spark,2894,21.1,5
+Data Scientist,tensorflow,2852,20.8,6
+Data Scientist,tableau,2850,20.8,7
+Data Scientist,azure,2597,18.9,8
+Data Scientist,pytorch,2233,16.3,9
+Data Scientist,hadoop,2101,15.3,10

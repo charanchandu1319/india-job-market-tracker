@@ -1,0 +1,16 @@
+skill,job_count,pct_of_jobs
+python,29911,65.3
+sql,29648,64.8
+aws,13687,29.9
+spark,13116,28.6
+azure,12459,27.2
+tableau,8113,17.7
+r,7804,17.0
+hadoop,7781,17.0
+java,7536,16.5
+scala,6147,13.4
+excel,6117,13.4
+power bi,5742,12.5
+databricks,5732,12.5
+pyspark,5463,11.9
+snowflake,5340,11.7
