@@ -27,7 +27,7 @@ Job postings located in India from the public *data_jobs* dataset (2023) by Luke
 ## Dashboard
 ![Overview](Images/page1_overview.png)
 ![Skills by role](Images/page2_skills_by_role.png)
-![Hiring landscape](Images/page3_hiring_landscape.png)
+![Hiring landscape](Images/page3_Hiring_landscape.png)
 
 ## Limitations
 - The data covers one year (2023), so it shows a snapshot, not a multi-year trend.
