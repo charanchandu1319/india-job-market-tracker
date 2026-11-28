@@ -25,9 +25,9 @@ Job postings located in India from the public *data_jobs* dataset (2023) by Luke
 - **Hiring volume:** Bengaluru has the most postings, followed by Hyderabad and Pune. Postings peaked in January and November 2023.
 
 ## Dashboard
-![Overview](images/page1_overview.png)
-![Skills by role](images/page2_skills_by_role.png)
-![Hiring landscape](images/page3_hiring_landscape.png)
+![Overview](Images/page1_overview.png.png)
+![Skills by role](Images/page2_skills_by_role.png.png)
+![Hiring landscape](Images/page3_hiring_landscape.png.png)
 
 ## Limitations
 - The data covers one year (2023), so it shows a snapshot, not a multi-year trend.
